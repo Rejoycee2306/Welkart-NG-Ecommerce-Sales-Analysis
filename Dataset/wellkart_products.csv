@@ -1,0 +1,43 @@
+product_id,product_name,category,unit_cost,list_price
+P001,Vitamin C 1000mg,supplements & vitamins,2350,3700
+P002,Multivitamin Daily,Supplements & Vitamins,3350,5500
+P003,Omega-3 Fish Oil,Supplements & Vitamins,3100,4800
+P004,Zinc + D3,Supplements & Vitamins,4950,8400
+P005,Iron Folic Tablets,Supplements & Vitamins,4000,6700
+P006,Immune Booster Syrup,Supplements & Vitamins,5850,8800
+P007,Calcium Plus,Supplements & Vitamins,4250,6600
+P008,Vitamin B Complex,supplements & vitamins,3800,5800
+P009,Magnesium 400,Supplements & Vitamins,3250,5400
+P010,Shea Body Lotion,Personal Care,1950,3000
+P011,Antiseptic Soap,Personal Care,2950,4400
+P012,Sunscreen SPF50,Personal Care,3200,5100
+P013,Mouthwash 500ml,Personal Care,2650,4000
+P014,Hand Sanitizer 500ml,Personal Care,1800,2600
+P015,Anti-Dandruff Shampoo,personal care,2550,3900
+P016,Roll-on Deodorant,Personal Care,1950,2700
+P017,Lip Balm Pack,Personal Care,4050,5900
+P018,Baby Diapers Pack,Baby Care,4450,5800
+P019,Baby Wipes x3,Baby Care,5650,7900
+P020,Infant Formula 400g,Baby Care,7800,11100
+P021,Baby Lotion,Baby Care,6400,9100
+P022,Teething Gel,baby care,3700,5000
+P023,Baby Cereal,Baby Care,3400,4700
+P024,Nipple Cream,Baby Care,5500,8000
+P025,Digital BP Monitor,Medical Devices,27700,35300
+P026,Glucometer Kit,Medical Devices,24100,31400
+P027,Digital Thermometer,Medical Devices,18800,24100
+P028,Pulse Oximeter,Medical Devices,20650,25900
+P029,Nebulizer Machine,medical devices,23000,29800
+P030,Weighing Scale,Medical Devices,7350,9100
+P031,Ovulation Test Kit,Sexual & Reproductive Health,2600,3800
+P032,Pregnancy Test x5,Sexual & Reproductive Health,2450,3700
+P033,Condoms Pack,Sexual & Reproductive Health,4200,5600
+P034,Menstrual Pads Value Pack,Sexual & Reproductive Health,1250,1800
+P035,Menstrual Cup,Sexual & Reproductive Health,3250,4800
+P036,Whey Protein 1kg,fitness & nutrition,10200,15900
+P037,Resistance Bands Set,Fitness & Nutrition,14150,20300
+P038,Yoga Mat,Fitness & Nutrition,15050,22700
+P039,Meal Replacement Shake,Fitness & Nutrition,5150,7400
+P040,Skipping Rope,Fitness & Nutrition,2850,4500
+P041,Protein Bars x12,Fitness & Nutrition,6600,9900
+P042,Shaker Bottle,Fitness & Nutrition,8650,14200
