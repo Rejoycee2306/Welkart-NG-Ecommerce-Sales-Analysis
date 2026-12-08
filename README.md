@@ -2,8 +2,7 @@
 
 A four-page Power BI dashboard (backed by SQL analysis) that answers six business questions about Welkart NG, a Nigerian health and wellness e-commerce business, using orders from **January 2025 to September 2026**.
 
-![Executive Overview](images/overview.png)
---- 
+
 ## Project Overview
 
 Welkart NG is a Nigerian health and wellness e-commerce business
@@ -27,7 +26,8 @@ business insights.
 The analysis covers six key areas: sales growth, profitability,
 discounting, customer performance, fulfilment, and business
 recommendations.
----
+
+
 ## Business Objectives
 The project aimed to answer the following questions:
 
@@ -45,7 +45,8 @@ The project aimed to answer the following questions:
     deliveries and returns vary by state, payment method and time?
 6.  **Recommendations:** What actions can the business take to improve
     profitability, customer retention and operational efficiency?
----
+
+
 ## Dataset Overview
 
 The analysis uses simulated e-commerce transaction data covering January
@@ -53,52 +54,41 @@ The analysis uses simulated e-commerce transaction data covering January
 
 The project brief describes four datasets:
 
-  -----------------------------------------------------------------------
-  Dataset                             Description
-  ----------------------------------- -----------------------------------
-  Customers                           Customer information, including
-                                      signup date, state and acquisition
-                                      channel
-
-  Products                            Product details, categories, unit
-                                      costs and list prices
-
-  Orders                              Order dates, delivery locations,
-                                      payment methods, order status,
-                                      discounts and delivery time
-
-  Order Items                         Product-level details, including
-                                      quantities and unit prices
-  -----------------------------------------------------------------------
+ | Dataset | Description |
+ | :--- | :--- | 
+ | **Customers** | Customer information, including signup date, state and acquisition channel |
+ | **Products** | Product details, categories, unit costs and list prices |
+ | **Orders** | Order dates, delivery locations, payment methods, order status, discounts and delivery time |
+ | **Order Items** | Product-level details, including quantities and unit prices |
 
 ### Dataset Summary
 
-  Metric                     Value
-  -------------------- -----------
-  Reporting Period       21 months
-  Total Customers            9,000
-  Buyers                     8,310
-  Total Orders              20,308
-  Delivered Orders          17,498
-  Units Sold                42,753
-  Product Categories             6
-  States Represented            15
+ | Metric | Value |
+ | :--- | :--- |
+ | Reporting Period | 21 months |
+ | Total Customers | 9,000 |
+ | Buyers | 8,310 |
+ | Total Orders | 20,308 |
+ | Delivered Orders | 17,498 |
+ | Units Sold | 42,753 |
+ | Product Categories | 6 |
+ | States Represented | 15 |
 
 *Note: The dataset is simulated and intended for analytical and
 portfolio purposes.*
----
+
 ## Tools and Technologies
 
 -   **MySQL:** Data validation, cleaning, transformation, relational
     joins, CTEs, aggregate functions, subqueries and window functions.
 -   **Power BI:** Data modelling, DAX measures, interactive
     visualisations and dashboard development.
----
+
 ## Data Preparation and SQL Analysis
 
 I used MySQL to prepare the datasets for analysis and investigate the
 business questions.
----
+
 ### Data Cleaning
 
 The preparation process involved:
@@ -115,7 +105,7 @@ The preparation process involved:
 -   Checking for invalid quantities, prices and costs.
 -   Validating relationships between customers, orders, products and
     order items.
----
+
 ### SQL Techniques Applied
 
 -   Data Definition Language (DDL) and Data Manipulation Language (DML)
@@ -127,7 +117,7 @@ The preparation process involved:
 -   Subqueries
 -   Window functions, including LAG() and ROW_NUMBER()
 -   Date functions and time-based analysis
----
+
 ### Analytical Approach
 
 The SQL analysis focused on:
@@ -140,7 +130,7 @@ The SQL analysis focused on:
 -   Repeat purchase behaviour by acquisition channel.
 -   Delivery performance across states, payment methods and time
     periods.
------
+
 ## Key Findings and Business Insights
 
 ### 1. Sales Growth: Revenue Is Growing, but Order Value Is Not
@@ -250,7 +240,7 @@ Further analysis revealed:
 **Business Insight:** Fulfilment challenges are not evenly distributed
 across the business. Payment method and delivery location are important
 areas for operational improvement.
----
+
 ## Business Recommendations
 
 Based on the findings, I identified the following priority actions:
@@ -272,22 +262,6 @@ Based on the findings, I identified the following priority actions:
 6.  **Review Medical Devices profitability:** Investigate product costs
     and pricing to understand why the category has the highest AOV but
     the lowest profit margin.
----
-## Power BI Dashboard
-
-The analysis was translated into a four-page interactive Power BI
-dashboard.
-
-### Dashboard Pages
-
-1.  **Executive Overview:** Overall business performance, sales trends,
-    revenue growth, orders, AOV and category/state contributions.
-2.  **Profitability:** Profit, profit margins, category performance and
-    the relationship between discount levels and profitability.
-3.  **Customers Performance:** Customer acquisition channels, repeat
-    purchase rates, customer value and top customers.
-4.  **Fulfilment:** Delivery performance, cancellations, failed
-    deliveries and returns across states, payment methods and time.
 
 ## Limitations and Further Analysis
 
@@ -326,6 +300,6 @@ better decision-making.
 
 ------------------------------------------------------------------------
 
-**Author:** Ese Rejoice Adaeze\
+**Author:** Eseonu Rejoice Adaeze\
 **Tools:** MySQL \| Power BI\
 **Project:** Welkart NG E-commerce Sales Performance Analysis
